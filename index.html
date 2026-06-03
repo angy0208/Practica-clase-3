@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Imágenes Dinámica</title>
+    <style>
+        /* Estilos muy sencillos para cumplir estéticamente */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #0d6efd;
+            margin-bottom: 10px;
+        }
+
+        p {
+            text-align: center;
+            color: #6c757d;
+            margin-bottom: 40px;
+        }
+
+        /* Contenedor principal que busca tu JavaScript */
+        #contenedor-galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* Estilo para las tarjetas que crea tu JS (etiqueta article) */
+        #contenedor-galeria article {
+            background-color: #ffffff;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Estilo para las imágenes */
+        #contenedor-galeria img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+
+        /* Estilo para tu botón con la clase .btn-eliminar */
+        .btn-eliminar {
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.2s;
+        }
+
+        .btn-eliminar:hover {
+            background-color: #bd2130;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Galería de Imágenes Dinámica</h1>
+    <p>Ejercicio 1 - Manipulación Moderna del DOM (Vanilla JS)</p>
+
+    <div id="contenedor-galeria"></div>
+
+    <script src="codigo.js"></script>
+</body>
+</html>
